@@ -11,6 +11,21 @@ It types Korean (Dubeolsik) and English. Hangul is composed on the device itself
 
 [한국어 설명: README.ko.md](README.ko.md)
 
+## The device
+
+![PAPERDECK device: top, front and right views](docs/images/device.png)
+
+The X4 is a small e-paper reader, about 114 × 69 × 5.9 mm.
+PAPERDECK uses it in landscape, with the button edge on the right. (Labels in the picture are in Korean.)
+
+1. **Screen**: 4.3-inch e-paper, 800 × 480.
+2. **Four buttons**: two long bars on the right edge, two buttons per bar.
+   From the top: next memo, previous memo, Confirm, Back.
+3. **Power**: top edge, left. Puts the device to sleep and wakes it.
+4. **Page bar**: top edge, near the middle. Turns pages while you read a book.
+
+Inside: ESP32-C3 (Wi-Fi and BLE), 650 mAh battery, USB-C. Sizes are approximate, from published reviews.
+
 ## What you need
 
 1. An **Xteink X4** (ESP32-C3, 800 × 480 e-paper).
