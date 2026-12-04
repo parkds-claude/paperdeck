@@ -1,0 +1,9 @@
+# 이름,   종류, 하위,    자리,      크기
+# X4 의 16MB 를 우리 펌웨어가 다 쓴다(SUMI 칸 표는 지운다, 2026-12-03 사용자 승인).
+nvs,      data, nvs,     0x9000,    0x6000,
+phy_init, data, phy,     0xf000,    0x1000,
+factory,  app,  factory, 0x10000,   0x500000,
+# 책 칸(2026-12-03): 펌웨어 칸 6MB 를 5MB 로 줄이고(펌웨어 3.4MB) 뒤 1MB 를 책에 쓴다. 메모 칸(storage)은 그대로.
+# 맥에서 tools/books.sh 로 넣는다. 꼴은 main/book.h. 하위 종류 0x40 은 main/reader.cpp 와 같아야 한다.
+books,    data, 0x40,    0x510000,  0x100000,
+storage,  data, spiffs,  0x610000,  0x9F0000,

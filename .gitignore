@@ -1,0 +1,16 @@
+# Build output
+build/
+managed_components/
+sdkconfig
+sdkconfig.old
+__pycache__/
+*.pyc
+
+# Never commit these: your own keys and flash backups
+NotesSecret.h
+MemoSecret.h
+backups/
+notes-bridge/state/
+
+# Memos copied off the device
+paperdeck-memos-*/

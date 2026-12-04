@@ -1,0 +1,24 @@
+menu "PaperDeck X4 memo"
+
+config MEMO_FLIP
+    bool "Rotate screen 180 degrees"
+    default n
+    help
+        화면이 거꾸로 보이면 켠다(단추가 어느 쪽에 오게 놓을지에 따라).
+
+config MEMO_ESPNOW_CHANNEL
+    int "ESP-NOW channel"
+    range 1 13
+    default 1
+    help
+        Stick 수신기와 같은 채널을 쓴다. Wi-Fi 보내기가 끝나면 이 채널로 돌아온다.
+
+config MEMO_NOTES_URL
+    string "notes-bridge base URL (ends with /)"
+    default ""
+    help
+        Optional: where your own notes-bridge (Mac Notes) listens, over HTTPS. Empty = off.
+        Also needs main/NotesSecret.h made by notes-bridge/tools/make_key.sh.
+        메모 앱 보내기 주소. 비우면 보내지 않는다.
+
+endmenu

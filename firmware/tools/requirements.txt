@@ -1,0 +1,2 @@
+esptool>=4.8
+littlefs-python>=0.12
